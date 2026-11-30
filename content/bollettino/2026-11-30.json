@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "direction": "andata",
+  "departure": "07:30",
+  "route": "Bergamo → A4 → uscita Agrate → viabilità ordinaria → ingresso A51 a Carugate → uscita San Donato Milanese",
+  "weather": {
+    "summary_text": "Cielo nuvoloso/parzialmente soleggiato, nessuna pioggia prevista e asfalto asciutto, ma temperature sotto i 4°C in tutti i punti del tragitto: rischio freddo intenso e possibile brina.",
+    "by_point": [
+      {"name": "Bergamo (07:30)",      "cond": "Nuvoloso",                 "temp_c": 2, "precip_mm": 0.0, "wind_kmh": 2, "wind_dir": "ENE"},
+      {"name": "Carugate (08:15)",     "cond": "Parzialmente soleggiato",  "temp_c": 3, "precip_mm": 0.0, "wind_kmh": 3, "wind_dir": "ENE"},
+      {"name": "San Donato (08:45)",   "cond": "Parzialmente soleggiato",  "temp_c": 3, "precip_mm": 0.0, "wind_kmh": 3, "wind_dir": "ENE"}
+    ]
+  },
+  "traffic": {
+    "estimated_minutes": 90,
+    "segments": [
+      {"name": "A4 Bergamo → Agrate",                 "minutes": 38},
+      {"name": "Surface Agrate → Carugate",           "minutes": 15},
+      {"name": "A51 Carugate → San Donato Milanese",  "minutes": 37}
+    ],
+    "incidents": [
+      {"where": "A51 dir. sud (A1 Milano-Napoli), allo svincolo Agrate B.", "desc": "Code per traffico intenso (fonte CCISS, segnalazione delle 06:46 di oggi)."},
+      {"where": "A51 dir. sud (A1 Milano-Napoli), tra Cologno Monzese e Lambrate", "desc": "Code a tratti per traffico intenso (fonte CCISS, segnalazione delle 06:44 di oggi)."}
+    ],
+    "notice": "",
+    "debug": "Directions OK sui 3 segmenti (38+15+37 min). Google Weather OK su previsione e storico (0 mm nelle 3h precedenti a Bergamo). CCISS RSS letto: 1 item su A4 Milano-Brescia ma fuori tratta (tra Seriate e Grumello, dir. Brescia, scartato) e 3 item su A51, di cui 2 pertinenti per tratta e direzione (riportati sopra) e 1 scartato perché in direzione opposta (verso Lecco, tra A1 e Linate). Serravalle raggiungibile ma senza contenuto testuale utile (viabilità caricata via iframe/JS). Luceverde: pagina caricata ma senza eventi testuali su A4/A51. Autostrade per l'Italia: HTTP 404. Ricerca web: nessuna notizia specifica di oggi su incidenti/cantieri A4 o A51 nella tratta di interesse."
+  },
+  "moto": {
+    "verdict": "no",
+    "label": "Niente moto",
+    "reasons": [
+      "Temperatura sotto i 4°C in tutti e tre i punti del tragitto (2-3°C)",
+      "Rischio brina/ghiaccio residuo nelle prime ore del mattino",
+      "Nessuna pioggia prevista e asfalto asciutto (0 mm nelle 3 ore precedenti)",
+      "Vento debole e visibilità buona (16 km), ma il freddo esclude da solo il verdetto positivo"
+    ]
+  },
+  "sources": [
+    {"name": "Google Maps Directions API", "url": "https://developers.google.com/maps/documentation/directions"},
+    {"name": "Google Weather API", "url": "https://developers.google.com/maps/documentation/weather"},
+    {"name": "CCISS — Viaggiare Informati (RSS)", "url": "https://www.cciss.it/rss"},
+    {"name": "Milano Serravalle — viabilità", "url": "https://www.serravalle.it/index.php/pillar/apri/viabilita"},
+    {"name": "Luceverde", "url": "https://www.luceverde.it/traffico"},
+    {"name": "Autostrade per l'Italia", "url": "https://www.autostrade.it/it/traffico-in-tempo-reale"}
+  ]
+}
