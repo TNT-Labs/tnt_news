@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "direction": "andata",
+  "departure": "07:30",
+  "route": "Bergamo → A4 → uscita Agrate → viabilità ordinaria → ingresso A51 a Carugate → uscita San Donato Milanese",
+  "weather": {
+    "summary_text": "Cielo sereno o poco nuvoloso lungo tutto il tragitto, nessuna pioggia prevista, ma temperature sotto zero in tutti i punti.",
+    "by_point": [
+      {"name": "Bergamo (07:30)",    "cond": "Sereno",                 "temp_c": -1, "precip_mm": 0.0, "wind_kmh": 3, "wind_dir": "NNE"},
+      {"name": "Carugate (08:15)",   "cond": "Parzialmente soleggiato","temp_c": -2, "precip_mm": 0.0, "wind_kmh": 2, "wind_dir": "NE"},
+      {"name": "San Donato (08:45)","cond": "Prevalentemente nuvoloso","temp_c": -2, "precip_mm": 0.0, "wind_kmh": 2, "wind_dir": "ESE"}
+    ]
+  },
+  "traffic": {
+    "estimated_minutes": 80,
+    "segments": [
+      {"name": "A4 Bergamo → Agrate",                 "minutes": 30},
+      {"name": "Surface Agrate → Carugate",           "minutes": 16},
+      {"name": "A51 Carugate → San Donato Milanese",  "minutes": 34}
+    ],
+    "incidents": [
+      {"where": "A51 Sud, svincolo Mecenate", "desc": "Cantiere attivo secondo la tabella Serravalle, termine previsto 31/12/2026."},
+      {"where": "A51, Cologno Sud", "desc": "Corsia di emergenza chiusa e corsia di decelerazione limitata 'fino a revoca' (dato dalla tabella cantieri di marzo 2026, non riconfermato per oggi)."}
+    ],
+    "notice": "Cantieri su A51 (Mecenate, Cologno Sud) da tabella Serravalle non aggiornata a oggi: verificare prima di partire.",
+    "debug": "Directions OK sui 3 segmenti (traffic_model=best_guess). Google Weather OK su tutti i 3 punti e sullo storico Bergamo (0mm nelle 3h precedenti). CCISS RSS letto (100 item): nessun evento pertinente ad A4 km145-190 o ad A51 Carugate-San Donato (solo un incidente A4 Milano-Brescia a Cormano, fuori tratta). Pagina viabilità Serravalle (www.serravalle.it/.../viabilita) non raggiungibile oggi (rate-limit): i due cantieri A51 riportati provengono da una ricerca web della tabella cantieri Serravalle di marzo 2026, non da verifica diretta odierna. Luceverde e Autostrade per l'Italia non consultate (fonti note come illeggibili, nessun tentativo oggi per mancanza di tempo utile)."
+  },
+  "moto": {
+    "verdict": "no",
+    "label": "Niente moto",
+    "reasons": [
+      "Temperatura sotto zero in tutti e tre i punti del tragitto (Bergamo, Carugate, San Donato): ben sotto la soglia dei 4°C",
+      "Rischio di gelo o ghiaccio residuo sull'asfalto nelle prime ore nonostante assenza di pioggia",
+      "Cielo sereno/poco nuvoloso, vento debole e visibilità ottima (16 km), ma il freddo intenso esclude comunque la moto"
+    ]
+  },
+  "sources": [
+    {"name": "Google Maps Directions API", "url": "https://developers.google.com/maps/documentation/directions"},
+    {"name": "Google Weather API", "url": "https://developers.google.com/maps/documentation/weather"},
+    {"name": "CCISS — Viaggiare Informati (RSS)", "url": "https://www.cciss.it/rss"},
+    {"name": "Milano Serravalle — viabilità (non raggiungibile oggi)", "url": "https://www.serravalle.it/index.php/pillar/apri/viabilita"},
+    {"name": "Milano Serravalle — tabella cantieri (marzo 2026)", "url": "https://www.serravalle.it/uploads/pagine/TAB_Cantieri_MARZO_2026.pdf"}
+  ]
+}
